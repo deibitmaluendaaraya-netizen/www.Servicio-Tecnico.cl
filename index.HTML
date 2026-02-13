@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicio Técnico PC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Agendar Servicio Técnico</h1>
+
+    <form id="formCita">
+        <label>Nombre</label>
+        <input type="text" id="nombre" required>
+
+        <label>Teléfono</label>
+        <input type="tel" id="telefono" required>
+
+        <label>Correo</label>
+        <input type="email" id="correo" required>
+
+        <label>Tipo de equipo</label>
+        <select id="equipo" required>
+            <option value="">Seleccione</option>
+            <option>PC de escritorio (torre)</option>
+            <option>Laptop / Notebook</option>
+        </select>
+
+        <label>Tipo de servicio</label>
+        <select id="servicio" required>
+            <option value="">Seleccione</option>
+            <option>Optimización de PC</option>
+            <option>Formateo</option>
+            <option>Reparación de hardware</option>
+            <option>Limpieza interna</option>
+            <option>Instalación de programas</option>
+            <option>Diagnóstico general</option>
+            <option>Revisión de disco duro (SSD/HDD)</option>
+            <option>Mantención de periféricos (teclado, mouse)</option>
+            <option>Cambio de contraseña de router</option>
+        </select>
+
+        <label>Fecha</label>
+        <input type="date" id="fecha" required>
+
+        <label>Hora</label>
+        <input type="time" id="hora" required>
+
+        <label>Descripción del problema</label>
+        <textarea id="descripcion" rows="3" placeholder="Ej: PC lenta, ruido en el disco, teclado no funciona, etc."></textarea>
+
+        <button type="submit">Agendar Cita</button>
+    </form>
+
+    <div id="mensaje"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+/* 🔥 Evita que los inputs se descuadren */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    color: rgb(92, 210, 240);
+}
+
+/* 🔥 Contenedor más ancho y mejor centrado */
+.container {
+    width: 90%;
+    max-width: 650px; /* Antes era 500 */
+    margin: 60px auto;
+    background: rgba(0,0,0,0.85);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #00c6ff;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00a2d6;
+}
+
+#mensaje {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #00ffcc;
+}
